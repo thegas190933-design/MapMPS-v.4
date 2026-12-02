@@ -635,7 +635,7 @@
           this.db = db;
           this.ready = true;
 
-          const mapDocRef = doc(db, 'artifacts', this.appId, 'public', 'data', 'school_campus_state', 'main_map_v5');
+          const mapDocRef = doc(db, 'artifacts', this.appId, 'public', 'data', 'school_campus_state', 'main_map_v6');
           onSnapshot(
             mapDocRef,
             (snap) => {
@@ -671,7 +671,7 @@
         const executeWrite = async () => {
           if (!this.user) return;
           try {
-            const mapDocRef = doc(db, 'artifacts', this.appId, 'public', 'data', 'school_campus_state', 'main_map_v5');
+            const mapDocRef = doc(db, 'artifacts', this.appId, 'public', 'data', 'school_campus_state', 'main_map_v6');
             await setDoc(mapDocRef, {
               objectsJson: JSON.stringify(objects),
               updatedAt: Date.now()
@@ -2463,34 +2463,6 @@
         "z": 44.5,
         "rotY": 180,
         "labelOffsetY": 8.02
-      },
-      {
-        "id": "obj_1796185420831",
-        "kind": "building",
-        "variant": "gable_roof",
-        "name": "อาคารเรียนใหม่",
-        "shortName": "อาคารใหม่",
-        "category": "อาคารเรียน (เลือกชั้นได้)",
-        "icon": "building-2",
-        "showLabel": true,
-        "floors": 3,
-        "width": 24,
-        "depth": 9,
-        "wallColor": "#f4e8d1",
-        "roofColor": "#0284c7",
-        "description": "อาคารเรียนหลายชั้น สามารถเลือกจำนวนชั้นและความกว้าง-ยาวได้อิสระ",
-        "rooms": [
-          {
-            "id": "rm_1796185420831",
-            "floor": "ชั้น 1",
-            "name": "ห้องเรียน 101",
-            "note": "ห้องเรียนทั่วไป"
-          }
-        ],
-        "x": -2,
-        "z": -2,
-        "rotY": 0,
-        "labelOffsetY": 15.979999999999997
       }
     ];
 
