@@ -635,7 +635,7 @@
           this.db = db;
           this.ready = true;
 
-          const mapDocRef = doc(db, 'artifacts', this.appId, 'public', 'data', 'school_campus_state', 'main_map_v3');
+          const mapDocRef = doc(db, 'artifacts', this.appId, 'public', 'data', 'school_campus_state', 'main_map_v5');
           onSnapshot(
             mapDocRef,
             (snap) => {
@@ -671,7 +671,7 @@
         const executeWrite = async () => {
           if (!this.user) return;
           try {
-            const mapDocRef = doc(db, 'artifacts', this.appId, 'public', 'data', 'school_campus_state', 'main_map_v3');
+            const mapDocRef = doc(db, 'artifacts', this.appId, 'public', 'data', 'school_campus_state', 'main_map_v5');
             await setDoc(mapDocRef, {
               objectsJson: JSON.stringify(objects),
               updatedAt: Date.now()
@@ -1234,7 +1234,6 @@
         "labelOffsetY": 16.619999999999997,
         "description": "อาคารเรียนหลายชั้น สามารถเลือกจำนวนชั้นและความกว้าง-ยาวได้อิสระ",
         "rooms": [
-          { "id": "rm_1796039258216", "floor": "ชั้น 1", "name": "ห้องเรียน 101", "note": "ห้องเรียนทั่วไป" },
           { "id": "room_1796095797745", "floor": "ชั้น 1", "name": "อ.3/1", "note": "" },
           { "id": "room_1796095805030", "floor": "ชั้น 1", "name": "อ.เตรียม", "note": "" },
           { "id": "room_1796095810673", "floor": "ชั้น 1", "name": "อ.1/1", "note": "" },
@@ -1739,10 +1738,10 @@
         "category": "กำแพง / รั้วโรงเรียน",
         "icon": "brick-wall",
         "showLabel": false,
-        "x": 2.5,
-        "z": 44.5,
+        "x": -21.5,
+        "z": 43.5,
         "rotY": 0,
-        "width": 103,
+        "width": 54,
         "depth": 1,
         "height": 2.5,
         "wallColor": "#979b9b",
@@ -2422,6 +2421,76 @@
         "labelOffsetY": 9.5,
         "description": "พื้นที่สีเขียวและต้นไม้ให้ร่มเงา",
         "rooms": []
+      },
+      {
+        "id": "obj_1796185251696",
+        "kind": "wall",
+        "variant": "concrete_pillar",
+        "name": "แนวกำแพง / รั้ว (สำเนา)",
+        "shortName": "กำแพงรั้ว (สำเนา)",
+        "category": "กำแพง / รั้วโรงเรียน",
+        "icon": "brick-wall",
+        "showLabel": false,
+        "x": 32,
+        "z": 43.5,
+        "rotY": 0,
+        "width": 44,
+        "depth": 1,
+        "height": 2.5,
+        "wallColor": "#979b9b",
+        "roofColor": "#aac9e9",
+        "labelOffsetY": 4.7,
+        "description": "แนวกำแพงกั้นเขตพื้นที่โรงเรียน",
+        "rooms": []
+      },
+      {
+        "id": "obj_1796185298367",
+        "kind": "shop",
+        "variant": "service_building",
+        "name": "ห้องดนตรีสากล",
+        "shortName": "ห้องดนตรีสากล",
+        "category": "ร้านค้า & สหกรณ์โรงเรียน",
+        "icon": "building",
+        "showLabel": true,
+        "width": 6,
+        "depth": 9,
+        "height": 2.5,
+        "wallColor": "#fef3c7",
+        "roofColor": "#5f686d",
+        "description": "เก็บอุปกร์และเครื่องดนตรี",
+        "rooms": [],
+        "x": 8,
+        "z": 44.5,
+        "rotY": 180,
+        "labelOffsetY": 8.02
+      },
+      {
+        "id": "obj_1796185420831",
+        "kind": "building",
+        "variant": "gable_roof",
+        "name": "อาคารเรียนใหม่",
+        "shortName": "อาคารใหม่",
+        "category": "อาคารเรียน (เลือกชั้นได้)",
+        "icon": "building-2",
+        "showLabel": true,
+        "floors": 3,
+        "width": 24,
+        "depth": 9,
+        "wallColor": "#f4e8d1",
+        "roofColor": "#0284c7",
+        "description": "อาคารเรียนหลายชั้น สามารถเลือกจำนวนชั้นและความกว้าง-ยาวได้อิสระ",
+        "rooms": [
+          {
+            "id": "rm_1796185420831",
+            "floor": "ชั้น 1",
+            "name": "ห้องเรียน 101",
+            "note": "ห้องเรียนทั่วไป"
+          }
+        ],
+        "x": -2,
+        "z": -2,
+        "rotY": 0,
+        "labelOffsetY": 15.979999999999997
       }
     ];
 
